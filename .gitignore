@@ -5,3 +5,5 @@ data/
 *.png
 .ipynb_checkpoints/
 .env
+checkpoints/
+*.pt
